@@ -11,7 +11,7 @@
              githooks="integration/git-hooks"
              remote="https://fuchsia.googlesource.com/fuchsia"
              gerrithost="https://fuchsia-review.googlesource.com"
-             revision="757cb126ecda892ab6bee1d938a1c772f3c2cb0b"/>
+             revision="34c1dc4e7bc640ea34e97e678234c2c359224df7"/>
   </projects>
   <hooks>
     <hook name="install-environment"
