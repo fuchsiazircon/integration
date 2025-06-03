@@ -659,7 +659,7 @@
              path="third_party/openthread"
              remote="https://fuchsia.googlesource.com/third_party/openthread"
              gerrithost="https://fuchsia-review.googlesource.com"
-             revision="083000835a307054c5d6b8b24ba5b54893fa1950"/>
+             revision="eb3f4a6093fdf0cab2a9ce4ab7735ac30587b6ec"/>
     <project name="third_party/openweave-core"
              gitsubmoduleof="fuchsia"
              path="third_party/openweave-core"
