@@ -7,7 +7,7 @@
             manifest="manifests/platform"
             root=""
             remote="https://fuchsia.googlesource.com/fuchsia"
-            revision="be406b65110ebfeec7e8a2df259bbf04c3d86fda"/>
+            revision="c61a6dcf3bd8df6aa1c8e212db5898f0e8ab1693"/>
   </imports>
   <projects>
     <project name="cobalt"
