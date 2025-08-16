@@ -11,7 +11,7 @@
              githooks="integration/git-hooks"
              remote="https://fuchsia.googlesource.com/fuchsia"
              gerrithost="https://fuchsia-review.googlesource.com"
-             revision="eb1ef55ad5e19d340ec3f71600cc81e3b2e795df"
+             revision="d7280b12564cf0fdb65fb4c3afa0ad2f2afddd0a"
              />
   </projects>
   <hooks>
